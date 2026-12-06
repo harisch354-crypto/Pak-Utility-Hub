@@ -1,21 +1,152 @@
 
-‎<!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>Pak Bill & Rate App</title>
-<style>
-body { font-family: Arial; text-align: center; background: #f2f2f2; padding: 20px; }
-h2 { color: #333; }
-a { display: block; background: #007BFF; color: white; padding: 15px; margin: 10px 0; text-decoration: none; border-radius: 5px; font-size: 18px; }
-.note { font-size: 14px; color: #666; margin-top: 15px; line-height: 1.5; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pak Utility Hub - Bill & Currency Check</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f4f8;
+      color: #0f172a;
+      padding: 20px 14px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+
+    .header p {
+      font-size: 14px;
+      color: #475569;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .utility-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 22px 14px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .utility-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+      border-color: #cbd5e1;
+    }
+
+    .icon-box {
+      width: 58px;
+      height: 58px;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .icon-bill {
+      background: #fef9c3;
+    }
+
+    .icon-gas {
+      background: #ffedd5;
+    }
+
+    .icon-currency {
+      background: #dbeafe;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 5px;
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: #475569;
+      line-height: 1.4;
+    }
+
+    /* تیسرا کارڈ متوازن ڈیزائن کے لیے مکمل چوڑائی میں */
+    .utility-card.wide-card {
+      grid-column: span 2;
+    }
+
+    @media (max-width: 480px) {
+      .header h1 {
+        font-size: 21px;
+      }
+
+      .utility-card {
+        padding: 18px 10px;
+      }
+    }
+  </style>
 </head>
 <body>
+  <div class="container">
+    <div class="header">
+      <h1>Pak Utility Hub</h1>
+      <p>Bill &amp; Currency Check</p>
+    </div>
 
-<h2>Pakistan Bill & Currency Check</h2>
+    <div class="cards-grid">
+      <a href="https://bill.pitc.com.pk/" target="_blank" rel="noopener noreferrer" class="utility-card">
+        <div class="icon-box icon-bill">⚡</div>
+        <div class="card-title">FESCO / LESCO Bill</div>
+        <div class="card-desc">بجلی کا بل چیک کریں</div>
+      </a>
 
-<a href="https://bill.pitc.com.pk/" target="_blank">FESCO / LESCO Bill Check</a>
-<a href="https://www.sngpl.com.pk/" target="_blank">Sui Gas Bill Check (SNGPL)</a>
-<a href="https://www.xe.com/currencyconverter/" target="_blank">Currency Rates</a>
+      <a href="https://www.sngpl.com.pk/" target="_blank" rel="noopener noreferrer" class="utility-card">
+        <div class="icon-box icon-gas">🔥</div>
+        <div class="card-title">Sui Gas Bill (SNGPL)</div>
+        <div class="card-desc">سوئی گیس کا بل چیک کریں</div>
+      </a>
 
-<div class="note">
+      <a href="https://www.xe.com/currencyconverter/" target="_blank" rel="noopener noreferrer" class="utility-card wide-card">
+        <div class="icon-box icon-currency">💱</div>
+        <div class="card-title">Currency Rates</div>
+        <div class="card-desc">کرنسی ریٹس چیک کریں</div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
